@@ -1,0 +1,1815 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Exports Royale connects global buyers with premium Nigerian cash crops including cocoa, cashew, sesame, ginger, garlic, soya beans, pigeon peas, and hibiscus.">
+    <meta name="theme-color" content="#0F2E18">
+    <title>Exports Royale | Luxury Nigerian Cash Crops Export</title>
+    <link rel="icon" type="image/png" href="logo%2022.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+    <style>
+        :root {
+            --royal-gold: #C9A962;
+            --royal-gold-light: #E8D5A3;
+            --royal-gold-dark: #9A7B3D;
+            --deep-green: #0F2E18;
+            --forest-green: #1A4D2E;
+            --emerald: #2D6A4F;
+            --cream: #F5F0E8;
+            --ivory: #FAF8F3;
+            --white: #FFFFFF;
+            --charcoal: #1A1A1A;
+            --slate: #6B7280;
+            --shadow-soft: 0 18px 50px rgba(18, 33, 24, 0.08);
+            --shadow-gold: 0 0 40px rgba(201, 169, 98, 0.3);
+            --shadow-luxury: 0 28px 90px rgba(15, 30, 24, 0.22);
+            --radius-xl: 32px;
+            --radius-lg: 24px;
+            --radius-md: 18px;
+            --radius-pill: 999px;
+            --transition-smooth: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            --max-width: 1320px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Inter", sans-serif;
+            background:
+                radial-gradient(circle at top left, rgba(201, 169, 98, 0.1), transparent 28%),
+                radial-gradient(circle at right 15% bottom 15%, rgba(26, 77, 46, 0.08), transparent 24%),
+                var(--ivory);
+            color: var(--charcoal);
+            line-height: 1.65;
+            overflow-x: hidden;
+        }
+
+        body.is-loading,
+        body.no-scroll {
+            overflow: hidden;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button,
+        input,
+        select,
+        textarea {
+            font: inherit;
+        }
+
+        button {
+            cursor: pointer;
+            border: 0;
+            background: none;
+        }
+
+        ::selection {
+            background: rgba(201, 169, 98, 0.2);
+            color: var(--deep-green);
+        }
+
+        .section {
+            position: relative;
+            padding: 7rem 1.5rem;
+        }
+
+        .section-shell {
+            width: min(100%, var(--max-width));
+            margin: 0 auto;
+        }
+
+        .section-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.85rem;
+            font-size: 0.76rem;
+            letter-spacing: 0.34rem;
+            text-transform: uppercase;
+            color: var(--royal-gold-dark);
+            margin-bottom: 1.1rem;
+            font-weight: 600;
+        }
+
+        .section-tag::before,
+        .section-tag::after {
+            content: "";
+            width: 48px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--royal-gold), transparent);
+        }
+
+        .section-head {
+            max-width: 760px;
+            margin-bottom: 3rem;
+        }
+
+        .section-head.center {
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+        }
+
+        .section-head h2,
+        .section-head h3 {
+            font-family: "Cormorant Garamond", serif;
+            font-size: clamp(2.6rem, 5vw, 4.4rem);
+            line-height: 0.95;
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+        }
+
+        .section-head p {
+            color: var(--slate);
+            font-size: 1.05rem;
+            max-width: 62ch;
+        }
+
+        .gold-script {
+            color: var(--royal-gold);
+            font-style: italic;
+            text-decoration: underline;
+            text-decoration-color: rgba(232, 213, 163, 0.46);
+            text-underline-offset: 0.14em;
+        }
+
+        .eyebrow-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.7rem;
+            padding: 0.9rem 1.2rem;
+            border-radius: var(--radius-pill);
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px) saturate(180%);
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 0.82rem;
+            letter-spacing: 0.14rem;
+            text-transform: uppercase;
+            margin-bottom: 1.6rem;
+        }
+
+        .eyebrow-pill i {
+            color: var(--royal-gold-light);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.7rem;
+            padding: 0.95rem 1.6rem;
+            border-radius: var(--radius-pill);
+            font-size: 0.92rem;
+            font-weight: 600;
+            letter-spacing: 0.04rem;
+            position: relative;
+            overflow: hidden;
+            isolation: isolate;
+            transition:
+                transform var(--transition-smooth),
+                box-shadow var(--transition-smooth),
+                background var(--transition-smooth),
+                color var(--transition-smooth),
+                border-color var(--transition-smooth);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+        }
+
+        .btn::after {
+            content: "";
+            position: absolute;
+            inset: -140% auto -140% -40%;
+            width: 42%;
+            transform: rotate(18deg) translateX(-180%);
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.46), transparent);
+            transition: transform 0.9s ease;
+            pointer-events: none;
+        }
+
+        .btn:hover::after {
+            transform: rotate(18deg) translateX(430%);
+        }
+
+        .btn-gold {
+            background: linear-gradient(135deg, var(--royal-gold-light), var(--royal-gold) 45%, var(--royal-gold-dark));
+            color: var(--deep-green);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .btn-glass {
+            background: rgba(255, 255, 255, 0.09);
+            color: var(--white);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(20px) saturate(180%);
+        }
+
+        .btn-green {
+            background: linear-gradient(135deg, var(--forest-green), var(--emerald));
+            color: var(--white);
+            box-shadow: 0 18px 36px rgba(26, 77, 46, 0.24);
+        }
+
+        .btn-outline-dark {
+            color: var(--deep-green);
+            border: 1px solid rgba(15, 46, 24, 0.14);
+            background: rgba(255, 255, 255, 0.72);
+        }
+
+        .btn-glass:hover {
+            background: rgba(255, 255, 255, 0.18);
+        }
+
+        .btn-outline-dark:hover {
+            border-color: var(--royal-gold);
+            color: var(--royal-gold-dark);
+        }
+
+        @keyframes floatGentle {
+            0%, 100% {
+                transform: translate3d(0, 0, 0);
+            }
+            50% {
+                transform: translate3d(0, -12px, 0);
+            }
+        }
+
+        @keyframes pulseGlow {
+            0%, 100% {
+                box-shadow: 0 0 0 rgba(201, 169, 98, 0);
+            }
+            50% {
+                box-shadow: 0 0 38px rgba(201, 169, 98, 0.3);
+            }
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), var(--shadow-luxury);
+            backdrop-filter: blur(20px) saturate(180%);
+        }
+
+        .reveal {
+            opacity: 0;
+            filter: blur(14px);
+            transform: translate3d(0, 46px, 0) scale(0.985);
+            transition:
+                opacity 0.9s ease,
+                transform 0.9s cubic-bezier(0.2, 1, 0.25, 1),
+                filter 0.9s ease;
+            transition-delay: var(--reveal-delay, 0ms);
+        }
+
+        .reveal.is-visible {
+            opacity: 1;
+            filter: blur(0);
+            transform: translate3d(0, 0, 0) scale(1);
+        }
+
+        .preloader {
+            position: fixed;
+            inset: 0;
+            z-index: 4000;
+            display: grid;
+            place-items: center;
+            background:
+                radial-gradient(circle at center, rgba(26, 77, 46, 0.35), transparent 36%),
+                linear-gradient(145deg, #08170d, var(--deep-green) 55%, #132f1b);
+            transition:
+                opacity 0.7s ease,
+                visibility 0.7s ease;
+        }
+
+        .preloader.is-hidden {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        .preloader-shell {
+            text-align: center;
+            color: var(--white);
+        }
+
+        .preloader-ring {
+            width: 112px;
+            height: 112px;
+            margin: 0 auto 1.5rem;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            border: 1px solid rgba(232, 213, 163, 0.26);
+            background: rgba(255, 255, 255, 0.05);
+            box-shadow:
+                0 0 0 12px rgba(201, 169, 98, 0.06),
+                0 0 55px rgba(201, 169, 98, 0.18);
+            animation: pulseRing 1.9s ease-in-out infinite;
+        }
+
+        .preloader-ring i {
+            font-size: 2.5rem;
+            color: var(--royal-gold);
+            text-shadow: 0 0 22px rgba(201, 169, 98, 0.5);
+        }
+
+        .preloader-shell h1 {
+            font-family: "Cormorant Garamond", serif;
+            font-size: clamp(2rem, 4vw, 3.25rem);
+            letter-spacing: 0.28rem;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+
+        .preloader-shell p {
+            letter-spacing: 0.38rem;
+            text-transform: uppercase;
+            font-size: 0.76rem;
+            color: rgba(255, 255, 255, 0.62);
+            margin-bottom: 1.3rem;
+        }
+
+        .preloader-bar {
+            width: min(260px, 72vw);
+            height: 6px;
+            border-radius: var(--radius-pill);
+            overflow: hidden;
+            background: rgba(255, 255, 255, 0.08);
+            margin: 0 auto;
+        }
+
+        .preloader-bar span {
+            display: block;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, var(--royal-gold-dark), var(--royal-gold-light), var(--royal-gold));
+            transform-origin: left;
+            animation: loadBar 1.8s ease forwards;
+        }
+
+        @keyframes pulseRing {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.06);
+            }
+        }
+
+        @keyframes loadBar {
+            0% {
+                transform: scaleX(0.1);
+            }
+            100% {
+                transform: scaleX(1);
+            }
+        }
+
+        .site-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1600;
+            transition:
+                background var(--transition-smooth),
+                box-shadow var(--transition-smooth),
+                border-color var(--transition-smooth);
+        }
+        .site-header.is-scrolled {
+            background: rgba(15, 30, 18, 0.85);
+            border-bottom: 1px solid rgba(201, 169, 98, 0.26);
+            box-shadow: 0 16px 50px rgba(5, 15, 8, 0.22);
+            backdrop-filter: blur(20px) saturate(180%);
+        }
+
+        .nav-shell {
+            width: min(100%, var(--max-width));
+            margin: 0 auto;
+            padding: 1rem 1.5rem;
+            display: grid;
+            grid-template-columns: auto 1fr auto;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.95rem;
+            min-width: 0;
+        }
+
+        .brand-mark {
+            width: 58px;
+            height: 58px;
+            overflow: visible;
+            border: 0;
+            box-shadow: none;
+            flex-shrink: 0;
+            background: transparent;
+            line-height: 0;
+        }
+
+        .brand-mark img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .brand-copy strong {
+            display: block;
+            font-family: "Cormorant Garamond", serif;
+            font-size: 1.7rem;
+            letter-spacing: -0.02em;
+            color: var(--white);
+            line-height: 1;
+        }
+
+        .brand-copy span {
+            display: block;
+            font-size: 0.7rem;
+            letter-spacing: 0.28rem;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.68);
+            margin-top: 0.2rem;
+        }
+
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            position: relative;
+            display: inline-block;
+            font-size: 0.79rem;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.86);
+            text-transform: uppercase;
+            letter-spacing: 0.26rem;
+            padding: 0.4rem 0;
+            transition: color var(--transition-smooth);
+        }
+
+        .nav-links a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--royal-gold), transparent);
+            transform: scaleX(0);
+            transform-origin: center;
+            transition: transform var(--transition-smooth);
+        }
+
+        .nav-links a:hover,
+        .nav-links a:focus-visible {
+            color: var(--royal-gold-light);
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a:focus-visible::after {
+            transform: scaleX(1);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 0.9rem;
+        }
+
+        .nav-cta {
+            min-width: 162px;
+        }
+
+        .menu-toggle {
+            display: none;
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--white);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            backdrop-filter: blur(20px) saturate(180%);
+        }
+
+        .mobile-backdrop,
+        .overlay-backdrop,
+        .cart-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 1500;
+            background: rgba(6, 14, 8, 0.48);
+            backdrop-filter: blur(10px);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity var(--transition-smooth);
+        }
+
+        .mobile-backdrop.is-active,
+        .overlay-backdrop.is-active,
+        .cart-backdrop.is-active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .mobile-panel {
+            position: fixed;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            z-index: 1700;
+            width: min(82vw, 360px);
+            padding: 1.35rem 1.25rem 2rem;
+            background:
+                linear-gradient(180deg, rgba(15, 30, 18, 0.98), rgba(9, 20, 12, 0.98)),
+                var(--deep-green);
+            transform: translateX(-104%);
+            transition: transform var(--transition-smooth);
+            display: flex;
+            flex-direction: column;
+            gap: 1.4rem;
+            border-right: 1px solid rgba(201, 169, 98, 0.2);
+            box-shadow: var(--shadow-luxury);
+        }
+
+        .mobile-panel.is-open {
+            transform: translateX(0);
+        }
+
+        .mobile-panel-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .mobile-close {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            color: var(--white);
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .mobile-nav {
+            display: flex;
+            flex-direction: column;
+            gap: 0.3rem;
+        }
+
+        .mobile-nav a {
+            padding: 0.95rem 0.35rem;
+            color: rgba(255, 255, 255, 0.88);
+            font-size: 0.9rem;
+            letter-spacing: 0.22rem;
+            text-transform: uppercase;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            padding: 8.5rem 1.5rem 4rem;
+            display: flex;
+            align-items: center;
+            color: var(--white);
+            background:
+                linear-gradient(90deg, rgba(6, 16, 10, 0.96) 0%, rgba(8, 20, 12, 0.9) 32%, rgba(10, 24, 15, 0.62) 62%, rgba(12, 29, 19, 0.78) 100%),
+                url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1920&q=80") center/cover no-repeat;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(180deg, rgba(7, 18, 11, 0.1), rgba(7, 18, 11, 0.34)),
+                radial-gradient(circle at 18% 22%, rgba(201, 169, 98, 0.22), transparent 24%),
+                radial-gradient(circle at 82% 18%, rgba(232, 213, 163, 0.1), transparent 24%);
+            pointer-events: none;
+        }
+
+        .hero-shell {
+            position: relative;
+            z-index: 1;
+            width: min(100%, var(--max-width));
+            margin: 0 auto;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.18fr) minmax(320px, 460px);
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .hero-copy h1 {
+            font-family: "Cormorant Garamond", serif;
+            font-size: clamp(3.7rem, 8vw, 6.8rem);
+            line-height: 0.92;
+            letter-spacing: -0.03em;
+            max-width: 11ch;
+            margin-bottom: 1.5rem;
+            text-shadow: 0 16px 48px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-copy p {
+            max-width: 58ch;
+            color: rgba(255, 255, 255, 0.84);
+            font-size: 1.05rem;
+            margin-bottom: 2rem;
+            text-shadow: 0 10px 30px rgba(0, 0, 0, 0.38);
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .hero-stats {
+            padding: 1.7rem;
+            border-radius: var(--radius-xl);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-stats::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(180deg, rgba(255, 255, 255, 0.12), transparent 42%),
+                radial-gradient(circle at top left, rgba(232, 213, 163, 0.18), transparent 36%);
+            pointer-events: none;
+        }
+
+        .hero-stats-top {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding-bottom: 1.4rem;
+            margin-bottom: 1.4rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .hero-stats-top img {
+            width: 72px;
+            height: 72px;
+            object-fit: cover;
+            border-radius: 0;
+            border: 0;
+            box-shadow: 0 0 32px rgba(201, 169, 98, 0.18);
+        }
+
+        .hero-stats-top strong {
+            display: block;
+            font-size: 1rem;
+            letter-spacing: 0.08rem;
+        }
+
+        .hero-stats-top span {
+            color: rgba(255, 255, 255, 0.66);
+            font-size: 0.92rem;
+        }
+
+        .stats-grid {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.9rem;
+        }
+
+        .stat-item {
+            position: relative;
+            overflow: hidden;
+            padding: 1.05rem 1rem;
+            border-radius: var(--radius-md);
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: transform var(--transition-smooth), border-color var(--transition-smooth), background var(--transition-smooth), box-shadow var(--transition-smooth);
+        }
+
+        .stat-item::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(120deg, transparent 18%, rgba(255, 255, 255, 0.15), transparent 76%);
+            transform: translateX(-130%);
+            transition: transform 1s ease;
+        }
+
+        .stat-item.is-counting,
+        .stat-item:hover {
+            transform: translateY(-4px);
+            border-color: rgba(232, 213, 163, 0.3);
+            background: rgba(255, 255, 255, 0.11);
+            animation: pulseGlow 1.4s ease-in-out infinite;
+        }
+
+        .stat-item.is-counted {
+            border-color: rgba(232, 213, 163, 0.28);
+            box-shadow: 0 18px 36px rgba(7, 16, 10, 0.2);
+        }
+
+        .stat-item.is-counting::before,
+        .stat-item.is-counted::before,
+        .stat-item:hover::before {
+            transform: translateX(130%);
+        }
+
+        .stat-item strong {
+            display: block;
+            font-family: "Cormorant Garamond", serif;
+            font-size: 2rem;
+            line-height: 1;
+            color: var(--royal-gold-light);
+            margin-bottom: 0.2rem;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .stat-item span {
+            color: rgba(255, 255, 255, 0.68);
+            font-size: 0.87rem;
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            left: 50%;
+            bottom: 2rem;
+            transform: translateX(-50%);
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.7rem;
+            color: rgba(255, 255, 255, 0.76);
+            letter-spacing: 0.26rem;
+            text-transform: uppercase;
+            font-size: 0.7rem;
+        }
+
+        .scroll-line {
+            width: 1px;
+            height: 62px;
+            background: linear-gradient(180deg, rgba(201, 169, 98, 0.15), var(--royal-gold), rgba(201, 169, 98, 0.15));
+            position: relative;
+            overflow: hidden;
+        }
+
+        .scroll-line::after {
+            content: "";
+            position: absolute;
+            top: -30%;
+            left: 0;
+            width: 100%;
+            height: 32px;
+            background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.95), transparent);
+            animation: scrollPulse 1.8s ease-in-out infinite;
+        }
+
+        @keyframes scrollPulse {
+            0% {
+                transform: translateY(-18px);
+                opacity: 0;
+            }
+            50% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(60px);
+                opacity: 0;
+            }
+        }
+
+        .ticker {
+            background: var(--deep-green);
+            border-top: 1px solid rgba(201, 169, 98, 0.3);
+            border-bottom: 1px solid rgba(201, 169, 98, 0.3);
+            overflow: hidden;
+        }
+
+        .ticker-track {
+            display: flex;
+            width: max-content;
+            animation: tickerMove 30s linear infinite;
+        }
+
+        .ticker-group {
+            display: flex;
+            align-items: center;
+            gap: 1.6rem;
+            padding: 1rem 0;
+            white-space: nowrap;
+        }
+
+        .ticker-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 1.6rem;
+            color: rgba(255, 255, 255, 0.78);
+            font-size: 0.9rem;
+            letter-spacing: 0.18rem;
+            text-transform: uppercase;
+        }
+
+        .ticker-item::after {
+            content: "";
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--royal-gold);
+            box-shadow: 0 0 10px rgba(201, 169, 98, 0.5);
+        }
+
+        .ticker-item:last-child::after {
+            display: none;
+        }
+
+        @keyframes tickerMove {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+        .cream {
+            background: linear-gradient(180deg, rgba(245, 240, 232, 0.96), rgba(250, 248, 243, 0.96));
+        }
+
+        .features-grid,
+        .products-grid,
+        .process-grid {
+            display: grid;
+            gap: 1.4rem;
+        }
+
+        .features-grid,
+        .process-grid {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+
+        .products-grid {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+
+        .feature-card,
+        .product-card,
+        .form-card,
+        .cart-item {
+            background: rgba(255, 255, 255, 0.92);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-soft);
+            border: 1px solid rgba(255, 255, 255, 0.82);
+        }
+
+        .feature-card {
+            position: relative;
+            padding: 2rem 1.6rem 1.75rem;
+            overflow: hidden;
+            transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+        }
+
+        .feature-card:hover,
+        .product-card:hover,
+        .process-card:hover,
+        .contact-item:hover,
+        .cart-fab:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 28px 60px rgba(18, 33, 24, 0.16);
+        }
+
+        .feature-card::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--royal-gold-dark), var(--royal-gold-light), var(--royal-gold));
+        }
+
+        .feature-icon,
+        .process-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 22px;
+            display: grid;
+            place-items: center;
+            background: linear-gradient(135deg, rgba(232, 213, 163, 0.34), rgba(201, 169, 98, 0.18));
+            color: var(--royal-gold-dark);
+            font-size: 1.4rem;
+            margin-bottom: 1.4rem;
+            transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+        }
+
+        .feature-card:hover .feature-icon,
+        .process-card:hover .process-icon {
+            transform: translateY(-5px) rotate(-4deg);
+            box-shadow: 0 18px 34px rgba(201, 169, 98, 0.16);
+        }
+
+        .feature-card h3,
+        .product-name,
+        .process-card h3,
+        .quote-visual-copy h3,
+        .form-card h3,
+        .contact-info-card h3,
+        .warehouse-banner h2,
+        .cta-shell h2,
+        .drawer-head h3,
+        .modal-copy h3 {
+            font-family: "Cormorant Garamond", serif;
+        }
+
+        .feature-card h3,
+        .process-card h3,
+        .product-name {
+            font-size: 2rem;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-card p,
+        .product-description,
+        .process-card p,
+        .form-card p,
+        .contact-info-card > p,
+        .quote-visual-copy p,
+        .cta-shell p,
+        .warehouse-banner p {
+            color: var(--slate);
+        }
+
+        .product-card {
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+        }
+
+        .product-image-wrap {
+            position: relative;
+            height: 260px;
+            overflow: hidden;
+            background: radial-gradient(circle at top left, rgba(201, 169, 98, 0.12), transparent 35%), linear-gradient(145deg, rgba(245, 240, 232, 0.96), rgba(255, 255, 255, 1));
+        }
+
+        .product-image-wrap img,
+        .cart-item img,
+        .modal-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-overlay {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding: 1.1rem;
+            background: linear-gradient(180deg, rgba(12, 29, 19, 0.04), rgba(12, 29, 19, 0.76));
+            opacity: 0;
+            transition: opacity var(--transition-smooth);
+        }
+
+        .product-card:hover .product-overlay {
+            opacity: 1;
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            z-index: 1;
+            padding: 0.45rem 0.75rem;
+            border-radius: var(--radius-pill);
+            font-size: 0.72rem;
+            letter-spacing: 0.12rem;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: var(--white);
+        }
+
+        .badge-best-seller { background: rgba(108, 74, 38, 0.9); }
+        .badge-premium, .badge-popular, .badge-new { background: rgba(201, 169, 98, 0.92); color: var(--deep-green); }
+        .badge-organic { background: rgba(45, 106, 79, 0.92); }
+
+        .product-info {
+            padding: 1.4rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+            flex: 1;
+        }
+
+        .product-category,
+        label,
+        .modal-category,
+        .drawer-total strong,
+        .footer-col h4 {
+            font-size: 0.76rem;
+            letter-spacing: 0.22rem;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: var(--royal-gold-dark);
+        }
+
+        .product-description {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 3.2em;
+        }
+
+        .product-footer,
+        .drawer-total,
+        .drawer-head,
+        .cart-item-row,
+        .modal-copy-top,
+        .footer-bottom {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .product-price,
+        .modal-price,
+        .drawer-total span {
+            font-family: "Cormorant Garamond", serif;
+            color: var(--deep-green);
+            line-height: 1;
+        }
+
+        .product-price { font-size: 2rem; }
+        .modal-price { font-size: 3rem; margin-bottom: 1.2rem; }
+        .drawer-total span { font-size: 2.3rem; }
+
+        .product-plus,
+        .icon-btn,
+        .social-link,
+        .mobile-close {
+            display: grid;
+            place-items: center;
+        }
+
+        .product-plus,
+        .icon-btn,
+        .social-link,
+        .cart-badge,
+        .contact-item-icon {
+            border-radius: 50%;
+        }
+
+        .product-plus {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--royal-gold-light), var(--royal-gold));
+            color: var(--deep-green);
+            box-shadow: 0 14px 30px rgba(201, 169, 98, 0.26);
+        }
+
+        .process-section {
+            background: radial-gradient(circle at 88% 12%, rgba(201, 169, 98, 0.18), transparent 18%), linear-gradient(180deg, #0a1d10, var(--deep-green) 45%, #0a1910);
+            color: var(--white);
+        }
+
+        .process-section .section-head p,
+        .process-card p,
+        .quote-visual-copy p,
+        .warehouse-banner p,
+        .cta-shell p,
+        .contact-item span,
+        .contact-item a,
+        .contact-info-card > p,
+        .hero-copy p,
+        .hero-stats-top span,
+        .stat-item span {
+            color: rgba(255, 255, 255, 0.72);
+        }
+
+        .process-card {
+            position: relative;
+            padding: 2rem 1.5rem 1.6rem;
+            border-radius: 28px;
+        }
+
+        .process-number {
+            position: absolute;
+            top: 0.8rem;
+            right: 1.2rem;
+            font-family: "Cormorant Garamond", serif;
+            font-size: 4.3rem;
+            line-height: 1;
+            color: rgba(201, 169, 98, 0.18);
+        }
+
+        .warehouse-banner,
+        .cta-section {
+            color: var(--white);
+            text-align: center;
+            padding: 6rem 1.5rem;
+        }
+
+        .warehouse-banner {
+            min-height: 500px;
+            display: grid;
+            place-items: center;
+            background: linear-gradient(180deg, rgba(7, 16, 10, 0.54), rgba(8, 18, 11, 0.82)), url("https://thumbs.dreamstime.com/b/jute-coffee-bags-filled-fresh-beans-neatly-stacked-warehouse-against-white-wall-ample-free-space-stored-organized-375195046.jpg") center/cover no-repeat;
+        }
+
+        .warehouse-banner h2,
+        .cta-shell h2,
+        .quote-visual-copy h3,
+        .contact-info-card h3,
+        .form-card h3 {
+            font-size: clamp(2.7rem, 6vw, 5rem);
+            line-height: 0.95;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.7rem;
+        }
+
+        .quote-grid,
+        .contact-grid,
+        .modal-grid,
+        .form-grid {
+            display: grid;
+            gap: 1.4rem;
+        }
+
+        .quote-grid,
+        .contact-grid,
+        .modal-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+        .quote-visual,
+        .contact-info-card {
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+        }
+
+        .quote-visual {
+            min-height: 100%;
+            position: relative;
+            box-shadow: var(--shadow-soft);
+            background: linear-gradient(180deg, rgba(8, 20, 12, 0.1), rgba(8, 20, 12, 0.52)), url("https://cdn-degco.nitrocdn.com/ghmGkkkWhQfXFDltOjZCywtZqVmemXOg/assets/images/optimized/rev-27f5962/nigerianports.gov.ng/wp-content/uploads/2022/04/tincan.jpg") center/cover no-repeat;
+        }
+
+        .quote-visual::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(12, 29, 19, 0.24), rgba(12, 29, 19, 0.84)), radial-gradient(circle at top left, rgba(201, 169, 98, 0.26), transparent 34%);
+        }
+
+        .quote-visual-copy {
+            position: absolute;
+            left: 2rem;
+            right: 2rem;
+            bottom: 2rem;
+            z-index: 1;
+            color: var(--white);
+            padding: 1.6rem;
+            border-radius: 24px;
+            background: linear-gradient(180deg, rgba(9, 20, 13, 0.36), rgba(9, 20, 13, 0.72));
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 22px 48px rgba(0, 0, 0, 0.18);
+            backdrop-filter: blur(14px);
+            text-shadow: 0 10px 28px rgba(0, 0, 0, 0.42);
+        }
+
+        .form-card {
+            padding: 2rem;
+        }
+
+        .form-card > p,
+        .contact-info-card > p,
+        .warehouse-banner p,
+        .cta-shell p,
+        .quote-visual-copy p {
+            max-width: 58ch;
+        }
+
+        .field,
+        .field-full {
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+
+        .field-full { grid-column: 1 / -1; }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 0.95rem 1rem;
+            border-radius: 18px;
+            border: 1px solid rgba(15, 46, 24, 0.12);
+            background: rgba(250, 248, 243, 0.9);
+            color: var(--charcoal);
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: rgba(201, 169, 98, 0.62);
+            box-shadow: 0 0 0 4px rgba(201, 169, 98, 0.15);
+            background: var(--white);
+        }
+
+        textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .form-actions,
+        .modal-actions,
+        .drawer-actions,
+        .hero-actions,
+        .social-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.9rem;
+            align-items: center;
+        }
+
+        .contact-info-card {
+            background: radial-gradient(circle at top right, rgba(201, 169, 98, 0.18), transparent 24%), linear-gradient(180deg, #0d2414, var(--deep-green));
+            color: var(--white);
+            padding: 2.1rem;
+            box-shadow: var(--shadow-luxury);
+        }
+
+        .contact-list {
+            display: grid;
+            gap: 1rem;
+            margin: 1.6rem 0;
+        }
+
+        .contact-item {
+            display: grid;
+            grid-template-columns: 48px 1fr;
+            gap: 1rem;
+            padding: 1rem;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: transform var(--transition-smooth), border-color var(--transition-smooth), background var(--transition-smooth), box-shadow var(--transition-smooth);
+        }
+
+        .contact-item-icon {
+            width: 48px;
+            height: 48px;
+            display: grid;
+            place-items: center;
+            color: var(--royal-gold-light);
+            background: rgba(201, 169, 98, 0.12);
+        }
+
+        .contact-item > div:last-child {
+            display: grid;
+            gap: 0.35rem;
+            align-content: start;
+        }
+
+        .contact-item strong {
+            display: block;
+            margin-bottom: 0.1rem;
+            font-size: 0.75rem;
+            letter-spacing: 0.18rem;
+            text-transform: uppercase;
+            color: var(--royal-gold-light);
+        }
+
+        .contact-item span,
+        .contact-item a {
+            line-height: 1.55;
+        }
+
+        .contact-item a {
+            display: inline-block;
+            width: fit-content;
+        }
+
+        .contact-item a + a {
+            margin-top: 0.22rem;
+        }
+
+        .contact-item:hover {
+            border-color: rgba(232, 213, 163, 0.22);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .cta-section {
+            background: linear-gradient(180deg, rgba(8, 18, 11, 0.56), rgba(8, 18, 11, 0.82)), url("https://www.shutterstock.com/image-photo/lush-cocoa-farm-indonesia-drone-260nw-2645934021.jpg") center/cover no-repeat;
+        }
+
+        .site-footer {
+            background: var(--charcoal);
+            color: rgba(255, 255, 255, 0.7);
+            padding: 5rem 1.5rem 1.4rem;
+        }
+
+        .partner-section {
+            padding: 0 1.5rem 3.4rem;
+        }
+
+        .partner-card {
+            width: min(100%, var(--max-width));
+            margin: 0 auto;
+            padding: 1.5rem 1.65rem;
+            border-radius: 28px;
+            display: grid;
+            grid-template-columns: auto minmax(0, 1fr) auto;
+            align-items: center;
+            gap: 1.4rem;
+            background:
+                linear-gradient(135deg, rgba(12, 28, 18, 0.92), rgba(9, 18, 12, 0.98)),
+                radial-gradient(circle at left center, rgba(201, 169, 98, 0.18), transparent 26%);
+            border: 1px solid rgba(201, 169, 98, 0.16);
+            box-shadow: var(--shadow-luxury);
+            color: var(--white);
+            transition: transform var(--transition-smooth), border-color var(--transition-smooth), box-shadow var(--transition-smooth), background var(--transition-smooth);
+            overflow: hidden;
+        }
+
+        .partner-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(201, 169, 98, 0.34);
+            box-shadow: 0 24px 56px rgba(7, 16, 10, 0.34);
+        }
+
+        .partner-mark {
+            width: 92px;
+            height: 92px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            padding: 0.65rem;
+            border-radius: 28px;
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.04));
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(16px);
+        }
+
+        .partner-mark img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            filter: drop-shadow(0 0 24px rgba(45, 106, 79, 0.55));
+        }
+
+        .partner-copy {
+            display: grid;
+            gap: 0.45rem;
+        }
+
+        .partner-copy small {
+            font-size: 0.74rem;
+            letter-spacing: 0.22rem;
+            text-transform: uppercase;
+            color: rgba(232, 213, 163, 0.74);
+        }
+
+        .partner-copy strong {
+            font-family: "Cormorant Garamond", serif;
+            font-size: 2rem;
+            line-height: 1;
+            color: var(--white);
+        }
+
+        .partner-copy span {
+            color: rgba(255, 255, 255, 0.72);
+            max-width: 58ch;
+        }
+
+        .partner-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            justify-content: center;
+            padding: 0.95rem 1.2rem;
+            border-radius: 999px;
+            border: 1px solid rgba(201, 169, 98, 0.28);
+            background: rgba(201, 169, 98, 0.08);
+            font-size: 0.82rem;
+            letter-spacing: 0.18rem;
+            text-transform: uppercase;
+            color: var(--royal-gold-light);
+            white-space: nowrap;
+        }
+
+        .warehouse-banner .section-shell,
+        .cta-shell {
+            display: grid;
+            gap: 1rem;
+            width: min(100%, 860px);
+            margin: 0 auto;
+            padding: clamp(1.75rem, 4vw, 2.5rem);
+            border-radius: 32px;
+            background: linear-gradient(180deg, rgba(9, 20, 13, 0.34), rgba(9, 20, 13, 0.62));
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 28px 64px rgba(0, 0, 0, 0.22);
+            backdrop-filter: blur(14px);
+        }
+
+        .warehouse-banner h2,
+        .warehouse-banner p,
+        .cta-shell h2,
+        .cta-shell p,
+        .quote-visual-copy h3,
+        .quote-visual-copy p {
+            text-shadow: 0 12px 34px rgba(0, 0, 0, 0.42);
+        }
+
+        .warehouse-banner p,
+        .cta-shell p,
+        .quote-visual-copy p {
+            color: rgba(255, 255, 255, 0.82);
+        }
+
+        .footer-grid {
+            width: min(100%, var(--max-width));
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.35fr 0.8fr 0.8fr 0.8fr;
+            gap: 2rem;
+            padding-bottom: 2.2rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .footer-brand .brand-mark {
+            width: min(100%, 240px);
+            height: auto;
+            margin-bottom: 1rem;
+        }
+
+        .footer-brand .brand-mark img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .footer-brand strong {
+            display: block;
+            font-family: "Cormorant Garamond", serif;
+            font-size: 2.1rem;
+            color: var(--white);
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-links { list-style: none; display: grid; gap: 0.7rem; }
+
+        .cart-fab {
+            position: fixed;
+            right: 1.4rem;
+            bottom: 1.4rem;
+            z-index: 1450;
+            width: 72px;
+            height: 72px;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            color: var(--deep-green);
+            background: linear-gradient(135deg, var(--royal-gold-light), var(--royal-gold), var(--royal-gold-dark));
+            box-shadow: var(--shadow-gold), 0 24px 50px rgba(10, 24, 15, 0.22);
+        }
+
+        .cart-badge {
+            position: absolute;
+            top: 0.25rem;
+            right: 0.2rem;
+            min-width: 24px;
+            height: 24px;
+            padding: 0 0.3rem;
+            display: grid;
+            place-items: center;
+            background: var(--deep-green);
+            color: var(--white);
+            font-size: 0.74rem;
+            font-weight: 700;
+        }
+        .cart-drawer {
+            position: fixed;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 1550;
+            width: min(480px, 100vw);
+            background: rgba(250, 248, 243, 0.96);
+            backdrop-filter: blur(22px) saturate(160%);
+            border-left: 1px solid rgba(201, 169, 98, 0.18);
+            box-shadow: -24px 0 70px rgba(10, 24, 15, 0.18);
+            transform: translateX(104%);
+            transition: transform var(--transition-smooth);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cart-drawer.is-open { transform: translateX(0); }
+        .drawer-head { padding: 1.3rem 1.3rem 1rem; border-bottom: 1px solid rgba(15, 46, 24, 0.08); }
+        .icon-btn { width: 42px; height: 42px; background: rgba(255, 255, 255, 0.72); color: var(--deep-green); border: 1px solid rgba(15, 46, 24, 0.08); }
+        .cart-items { flex: 1; overflow-y: auto; padding: 1.1rem 1.3rem; display: flex; flex-direction: column; gap: 1rem; }
+        .cart-empty { margin: auto 0; text-align: center; padding: 2rem 1rem; color: var(--slate); }
+        .cart-item { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 1rem; padding: 0.9rem; }
+        .cart-item img { width: 88px; height: 88px; border-radius: 18px; background: var(--cream); }
+        .cart-item-info strong { display: block; font-family: "Cormorant Garamond", serif; font-size: 1.75rem; line-height: 0.95; margin-bottom: 0.2rem; }
+        .cart-item-meta,.form-note,.toast-copy p { color: var(--slate); font-size: 0.89rem; }
+        .qty-controls { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.25rem; border-radius: 999px; background: rgba(245, 240, 232, 0.9); border: 1px solid rgba(15, 46, 24, 0.08); }
+        .qty-controls button { width: 30px; height: 30px; border-radius: 50%; }
+        .qty-controls span { min-width: 28px; text-align: center; font-weight: 600; color: var(--deep-green); }
+        .cart-remove { color: #b42318; }
+        .drawer-foot { padding: 1.2rem 1.3rem 1.4rem; border-top: 1px solid rgba(15, 46, 24, 0.08); background: rgba(255, 255, 255, 0.74); }
+        .modal-shell { position: fixed; inset: 0; z-index: 1650; display: grid; place-items: center; padding: 1.5rem; opacity: 0; pointer-events: none; transition: opacity var(--transition-smooth); }
+        .modal-shell.is-open { opacity: 1; pointer-events: auto; }
+        .modal-card { width: min(1100px, 100%); max-height: 88vh; overflow: auto; background: rgba(250, 248, 243, 0.96); border-radius: 32px; border: 1px solid rgba(255, 255, 255, 0.88); box-shadow: var(--shadow-luxury); }
+        .modal-media { background: radial-gradient(circle at top left, rgba(201, 169, 98, 0.16), transparent 34%), linear-gradient(180deg, rgba(255,255,255,0.82), rgba(245,240,232,0.94)); padding: 1.2rem; }
+        .modal-media img { min-height: 460px; border-radius: 24px; }
+        .modal-copy { padding: 1.6rem; }
+        .modal-specs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.85rem; margin-bottom: 1.5rem; }
+        .modal-spec { padding: 1rem; border-radius: 18px; background: rgba(255, 255, 255, 0.72); border: 1px solid rgba(15, 46, 24, 0.08); }
+        .modal-spec strong { display: block; font-size: 0.74rem; letter-spacing: 0.14rem; text-transform: uppercase; color: var(--slate); margin-bottom: 0.22rem; }
+        .toast-stack { position: fixed; right: 1.25rem; bottom: 6.8rem; z-index: 1800; display: grid; gap: 0.75rem; width: min(360px, calc(100vw - 2rem)); }
+        .toast { display: grid; grid-template-columns: 44px 1fr auto; align-items: center; gap: 0.9rem; padding: 0.95rem 1rem; border-radius: 20px; background: rgba(255,255,255,0.92); border: 1px solid rgba(15,46,24,0.08); box-shadow: 0 24px 46px rgba(18,33,24,0.14); }
+        .toast.success { border-left: 4px solid #15803d; }
+        .toast.error { border-left: 4px solid #b42318; }
+        .toast-icon { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; }
+        .toast.success .toast-icon { background: rgba(21,128,61,0.12); color: #15803d; }
+        .toast.error .toast-icon { background: rgba(180,35,24,0.12); color: #b42318; }
+        .footer-bottom { width: min(100%, var(--max-width)); margin: 0 auto; padding-top: 1.2rem; font-size: 0.9rem; }
+
+        @media (max-width: 1180px) {
+            .hero-grid,.quote-grid,.contact-grid,.modal-grid { grid-template-columns: 1fr; }
+            .features-grid,.process-grid,.products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .hero-copy h1,
+            .section-head p { max-width: none; }
+            .hero-copy { max-width: 760px; }
+            .hero-stats { width: min(100%, 560px); }
+            .warehouse-banner .section-shell,
+            .cta-shell { width: min(100%, 920px); }
+        }
+
+        @media (max-width: 920px) {
+            .nav-shell { grid-template-columns: auto auto; justify-content: space-between; }
+            .nav-links,.nav-cta { display: none; }
+            .menu-toggle { display: grid; }
+            .hero { min-height: auto; padding-top: 8rem; padding-bottom: 6rem; }
+            .section,.warehouse-banner,.cta-section { padding-left: 1.25rem; padding-right: 1.25rem; }
+            .nav-shell { padding: 0.95rem 1.1rem; }
+            .brand-copy strong { font-size: 1.45rem; }
+            .brand-copy span { letter-spacing: 0.2rem; }
+            .section-head h2,
+            .section-head h3 { font-size: clamp(2.4rem, 7vw, 4rem); }
+            .hero-copy h1 { font-size: clamp(3.15rem, 10vw, 5.2rem); max-width: 12ch; }
+            .hero-copy p { font-size: 1rem; }
+            .hero-grid { gap: 1.5rem; }
+            .hero-stats-top { align-items: flex-start; }
+            .quote-visual,
+            .contact-info-card,
+            .form-card { min-height: auto; }
+            .warehouse-banner .section-shell,
+            .cta-shell,
+            .quote-visual-copy { padding: 1.4rem; }
+        }
+
+        @media (max-width: 768px) {
+            .features-grid,.products-grid,.process-grid,.form-grid,.footer-grid,.modal-specs { grid-template-columns: 1fr; }
+            .hero-actions,.modal-actions,.form-actions,.footer-bottom { flex-direction: column; align-items: stretch; }
+            .section { padding: 5.5rem 1rem; }
+            .warehouse-banner,
+            .cta-section { padding-top: 5rem; padding-bottom: 5rem; }
+            .section-tag {
+                gap: 0.6rem;
+                font-size: 0.68rem;
+                letter-spacing: 0.22rem;
+            }
+            .section-tag::before,
+            .section-tag::after { width: 28px; }
+            .hero-copy h1 { max-width: none; font-size: clamp(2.8rem, 11vw, 4.25rem); }
+            .hero-copy p,
+            .section-head p { font-size: 0.96rem; }
+            .eyebrow-pill {
+                flex-wrap: wrap;
+                row-gap: 0.35rem;
+                padding: 0.8rem 1rem;
+                font-size: 0.74rem;
+                letter-spacing: 0.1rem;
+            }
+            .hero-actions .btn,
+            .form-actions .btn,
+            .drawer-actions .btn,
+            .modal-actions .btn { width: 100%; }
+            .hero-stats { width: 100%; padding: 1.35rem; }
+            .hero-stats-top { flex-direction: column; }
+            .hero-stats-top img { width: 60px; height: 60px; }
+            .stats-grid { grid-template-columns: 1fr; }
+            .stat-item strong { font-size: 2.2rem; }
+            .scroll-indicator { display: none; }
+            .ticker-item {
+                gap: 1rem;
+                font-size: 0.78rem;
+                letter-spacing: 0.12rem;
+            }
+            .quote-visual { min-height: 400px; }
+            .form-card,.contact-info-card,.modal-copy,.modal-media { padding: 1.5rem; }
+            .quote-visual-copy {
+                left: 1rem;
+                right: 1rem;
+                bottom: 1rem;
+                padding: 1.2rem;
+            }
+            .contact-item {
+                grid-template-columns: 42px 1fr;
+                gap: 0.85rem;
+                padding: 0.9rem;
+            }
+            .contact-item-icon { width: 42px; height: 42px; }
+            .cart-drawer { width: 100vw; }
+            .drawer-actions,
+            .drawer-total,
+            .modal-copy-top { flex-direction: column; align-items: stretch; }
+            .modal-shell { padding: 0.75rem; }
+            .modal-card { border-radius: 24px; max-height: 94vh; }
+            .modal-media img { min-height: 300px; }
+            .partner-card { grid-template-columns: 1fr; align-items: flex-start; }
+            .partner-link { white-space: normal; }
+            .partner-mark { width: 84px; height: 84px; }
+            .footer-bottom { text-align: center; }
+        }
+
+        @media (max-width: 560px) {
+            .nav-shell { padding: 0.9rem 0.85rem; }
+            .brand { gap: 0.7rem; }
+            .brand-mark { width: 48px; height: 48px; }
+            .brand-copy strong { font-size: 1.2rem; }
+            .brand-copy span { font-size: 0.62rem; letter-spacing: 0.14rem; }
+            .mobile-panel { width: 100vw; padding: 1.15rem 1rem 1.5rem; }
+            .mobile-nav a { letter-spacing: 0.16rem; font-size: 0.84rem; }
+            .hero { padding-top: 7.1rem; padding-bottom: 4.75rem; }
+            .hero-copy h1 { font-size: clamp(2.45rem, 12vw, 3.4rem); }
+            .hero-copy p { font-size: 0.92rem; }
+            .section-head h2,
+            .section-head h3,
+            .warehouse-banner h2,
+            .cta-shell h2,
+            .quote-visual-copy h3,
+            .contact-info-card h3,
+            .form-card h3 { font-size: clamp(2.1rem, 10vw, 3rem); }
+            .stats-grid,
+            .contact-list { gap: 0.75rem; }
+            .stat-item { padding: 0.95rem 0.9rem; }
+            .product-info,
+            .form-card,
+            .contact-info-card,
+            .modal-copy,
+            .modal-media { padding: 1.2rem; }
+            .quote-visual { min-height: 340px; }
+            .quote-visual-copy { padding: 1rem; }
+            .ticker-item { font-size: 0.72rem; letter-spacing: 0.1rem; }
+            .cart-item { grid-template-columns: 72px minmax(0, 1fr); gap: 0.8rem; }
+            .cart-item img { width: 72px; height: 72px; }
+            .cart-item-info strong { font-size: 1.45rem; }
+            .drawer-head,
+            .cart-items,
+            .drawer-foot { padding-left: 1rem; padding-right: 1rem; }
+            .cart-fab { right: 1rem; bottom: 1rem; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+            .reveal {
+                opacity: 1;
+                filter: none;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body class="is-loading">
+    <div class="preloader" id="preloader"><div class="preloader-shell"><div class="preloader-ring"><i class="fa-solid fa-crown"></i></div><h1>Exports Royale</h1><p>Premium Nigerian Cash Crops</p><div class="preloader-bar"><span></span></div></div></div>
+    <div class="mobile-backdrop" id="mobileBackdrop"></div>
+    <header class="site-header" id="siteHeader"><div class="nav-shell"><a class="brand" href="#top"><span class="brand-mark"><img src="logo 1.png" alt="Exports Royale logo"></span><span class="brand-copy"><strong>Exports Royale</strong><span>Nigeria's Finest</span></span></a><nav><ul class="nav-links"><li><a href="#products">Products</a></li><li><a href="#process">Process</a></li><li><a href="#quote">Quote</a></li><li><a href="#contact">Contact</a></li></ul></nav><div class="nav-actions"><a class="btn btn-gold nav-cta" href="#quote">Request Quote</a><button class="menu-toggle" id="menuToggle" aria-label="Open mobile menu"><i class="fa-solid fa-bars"></i></button></div></div></header>
+    <aside class="mobile-panel" id="mobilePanel"><div class="mobile-panel-header"><a class="brand" href="#top"><span class="brand-mark"><img src="logo 1.png" alt="Exports Royale logo"></span><span class="brand-copy"><strong>Exports Royale</strong><span>Nigeria's Finest</span></span></a><button class="mobile-close" id="mobileClose" aria-label="Close mobile menu"><i class="fa-solid fa-xmark"></i></button></div><nav class="mobile-nav"><a href="#products">Products</a><a href="#process">Process</a><a href="#quote">Quote</a><a href="#contact">Contact</a></nav><a class="btn btn-gold" href="#quote">Request Quote</a></aside>
+
+    <main id="top">
+        <section class="hero"><div class="hero-shell"><div class="hero-grid"><div class="hero-copy reveal"><div class="eyebrow-pill"><i class="fa-solid fa-gem"></i><span>Since 2020 — Lagos, Nigeria</span></div><h1>Nigeria's <span class="gold-script">Premium</span> Cash Crops, Delivered to the World</h1><p>Exports Royale curates Nigeria's finest cashew, cocoa, sesame, ginger, garlic, soya beans, pigeon peas, and hibiscus for discerning global buyers who demand verified quality, elegant service, and logistics confidence at scale.</p><div class="hero-actions"><a class="btn btn-gold" href="#products"><i class="fa-solid fa-seedling"></i>Explore Products</a><a class="btn btn-glass" href="#quote"><i class="fa-regular fa-file-lines"></i>Get a Quote</a></div></div><aside class="hero-stats glass-card reveal"><div class="hero-stats-top"><img src="logo 1.png" alt="Exports Royale emblem"><div><strong>ISO 9001:2015 Certified</strong><span>Trusted export systems, transparent sourcing, and verified post-harvest handling.</span></div></div><div class="stats-grid"><div class="stat-item"><strong data-counter="6" data-suffix="+">0</strong><span>Years of export excellence</span></div><div class="stat-item"><strong data-counter="40" data-suffix="+">0</strong><span>Countries served globally</span></div><div class="stat-item"><strong data-counter="50" data-suffix="K">0</strong><span>Tons handled per year</span></div><div class="stat-item"><strong data-counter="99" data-suffix="%">0</strong><span>Buyer satisfaction rate</span></div></div></aside></div></div><a class="scroll-indicator" href="#products"><span>Scroll</span><span class="scroll-line"></span></a></section>
+        <div class="ticker"><div class="ticker-track"><div class="ticker-group"><span class="ticker-item">Cashew Nuts</span><span class="ticker-item">Cocoa Beans</span><span class="ticker-item">Sesame Seeds</span><span class="ticker-item">Ginger</span><span class="ticker-item">Garlic</span><span class="ticker-item">Soya Beans</span><span class="ticker-item">Pigeon Peas</span><span class="ticker-item">Hibiscus (Zobo)</span></div><div class="ticker-group" aria-hidden="true"><span class="ticker-item">Cashew Nuts</span><span class="ticker-item">Cocoa Beans</span><span class="ticker-item">Sesame Seeds</span><span class="ticker-item">Ginger</span><span class="ticker-item">Garlic</span><span class="ticker-item">Soya Beans</span><span class="ticker-item">Pigeon Peas</span><span class="ticker-item">Hibiscus (Zobo)</span></div></div></div>
+        <section class="section cream"><div class="section-shell"><div class="section-head reveal"><span class="section-tag">Why Exports Royale</span><h2>Luxury service, <span class="gold-script">agricultural depth</span>, and export discipline.</h2><p>We blend premium sourcing with precise logistics, formal quality controls, and a polished buyer experience that feels more private office than commodity desk.</p></div><div class="features-grid"><article class="feature-card reveal"><div class="feature-icon"><i class="fa-solid fa-award"></i></div><h3>Premium Quality</h3><p>Every shipment is backed by SGS-certified testing, export-grade handling, and curated lots selected for consistency.</p></article><article class="feature-card reveal"><div class="feature-icon"><i class="fa-solid fa-ship"></i></div><h3>Global Logistics</h3><p>We move product confidently into 40+ markets with vessel coordination, documentation support, and tracking visibility.</p></article><article class="feature-card reveal"><div class="feature-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div><h3>Competitive Pricing</h3><p>Direct farm and aggregator relationships keep pricing sharp while preserving premium standards.</p></article><article class="feature-card reveal"><div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div><h3>Secure Payments</h3><p>Flexible structures including LC, TT, and escrow create smooth transactions with reduced counterparty risk.</p></article></div></div></section>
+        <section class="section" id="products"><div class="section-shell"><div class="section-head reveal"><span class="section-tag">Product Catalog</span><h2>Premium <span class="gold-script">Cash Crops</span></h2><p>Explore our flagship export lines, each prepared for buyers seeking quality assurance, dependable volume, and elegant handling.</p></div><div class="products-grid" id="productGrid"></div></div></section>
+        <section class="section process-section" id="process"><div class="section-shell"><div class="section-head reveal"><span class="section-tag">How We Work</span><h2>Refined process, global-ready <span class="gold-script">execution</span>.</h2><p>From sourcing to loading, our workflow is designed to protect quality, reduce surprises, and help buyers move with confidence.</p></div><div class="process-grid"><article class="process-card glass-card reveal"><span class="process-number">01</span><div class="process-icon"><i class="fa-solid fa-seedling"></i></div><h3>Sourcing</h3><p>Trusted producing belts with crop-specific partner networks and traceability standards.</p></article><article class="process-card glass-card reveal"><span class="process-number">02</span><div class="process-icon"><i class="fa-solid fa-microscope"></i></div><h3>Processing</h3><p>Sorting, cleaning, drying, and packaging matched to export-grade requirements.</p></article><article class="process-card glass-card reveal"><span class="process-number">03</span><div class="process-icon"><i class="fa-solid fa-clipboard-check"></i></div><h3>Quality Control</h3><p>Moisture, purity, foreign matter, and presentation checkpoints across every consignment.</p></article><article class="process-card glass-card reveal"><span class="process-number">04</span><div class="process-icon"><i class="fa-solid fa-ship"></i></div><h3>Global Shipping</h3><p>Export paperwork, loading, and forwarding coordinated from port to destination.</p></article></div></div></section>
+        <section class="warehouse-banner"><div class="section-shell reveal"><span class="section-tag" style="justify-content:center;color:rgba(232,213,163,.88)">Storage &amp; Assurance</span><h2>World-Class Storage Facilities</h2><p>Our warehousing environment is designed for clean staging, organized bulk handling, and shipment readiness that protects value before loading.</p><a class="btn btn-gold" href="#contact">Schedule a Visit</a></div></section>
+        <section class="section cream" id="quote"><div class="section-shell"><div class="quote-grid"><div class="quote-visual reveal"><div class="quote-visual-copy"><span class="section-tag" style="color:rgba(232,213,163,.9)">Apapa &amp; Tin Can</span><h3>Lagos port access built for export velocity.</h3><p>Send us your target product, quantity, and destination. We'll prepare a tailored commercial response and next-step guidance.</p></div></div><div class="form-card reveal"><span class="section-tag" style="margin-bottom:.7rem">Request Quote</span><h3>Tell us what you need.</h3><p>Share your product interest and shipping destination, and we'll craft a response suited to your buying requirements.</p><form id="quoteForm" novalidate><div class="form-grid"><div class="field"><label for="quoteName">Full Name*</label><input id="quoteName" name="fullName" type="text" required></div><div class="field"><label for="quoteEmail">Email*</label><input id="quoteEmail" name="email" type="email" required></div><div class="field"><label for="quoteCompany">Company</label><input id="quoteCompany" name="company" type="text"></div><div class="field"><label for="quotePhone">Phone</label><input id="quotePhone" name="phone" type="tel"></div><div class="field"><label for="quoteProduct">Product Interest*</label><select id="quoteProduct" name="productInterest" required><option value="">Select a product</option><option>Cashew Nuts</option><option>Cocoa Beans</option><option>Sesame Seeds</option><option>Ginger</option><option>Garlic</option><option>Soya Beans</option><option>Pigeon Peas</option><option>Hibiscus (Zobo)</option><option>Mixed Products</option></select></div><div class="field"><label for="quoteQuantity">Quantity (MT)*</label><input id="quoteQuantity" name="quantity" type="number" min="1" step="1" required></div><div class="field-full"><label for="quoteDestination">Destination*</label><input id="quoteDestination" name="destination" type="text" required></div><div class="field-full"><label for="quoteRequirements">Additional Requirements</label><textarea id="quoteRequirements" name="requirements" placeholder="Tell us about grade, packaging, specs, inspection, or shipping expectations."></textarea></div></div><div class="form-actions"><button class="btn btn-green" type="submit"><i class="fa-solid fa-paper-plane"></i>Submit Quote Request</button><span class="form-note">Saved locally in anonymous browser storage.</span></div></form></div></div></div></section>
+        <section class="section" id="contact"><div class="section-shell"><div class="section-head center reveal"><span class="section-tag">Contact</span><h2>Let's Talk</h2><p>Whether you're placing an inquiry, planning a visit, or validating supply readiness, our team is ready to respond with clarity and care.</p></div><div class="contact-grid"><div class="contact-info-card reveal"><h3>Let's Talk</h3><p>Luxury service meets practical export support from our Lagos base.</p><div class="contact-list"><div class="contact-item"><div class="contact-item-icon"><i class="fa-solid fa-location-dot"></i></div><div><strong>Address</strong><span>Apapa, Lagos, Nigeria</span></div></div><div class="contact-item"><div class="contact-item-icon"><i class="fa-solid fa-phone-volume"></i></div><div><strong>Phone</strong><a href="tel:+2349043708371">+2349043708371</a><a href="tel:+2348109366473">+2348109366473</a></div></div><div class="contact-item"><div class="contact-item-icon"><i class="fa-solid fa-envelope"></i></div><div><strong>Email</strong><a href="mailto:exportsroyaleltd@gmail.com">exportsroyaleltd@gmail.com</a></div></div><div class="contact-item"><div class="contact-item-icon"><i class="fa-solid fa-clock"></i></div><div><strong>Business Hours</strong><span>Mon - Fri, 8:00 AM - 6:00 PM WAT</span></div></div></div><div class="social-row"><a class="social-link" href="#"><i class="fa-brands fa-facebook-f"></i></a><a class="social-link" href="#"><i class="fa-brands fa-x-twitter"></i></a><a class="social-link" href="#"><i class="fa-brands fa-linkedin-in"></i></a><a class="social-link" href="#"><i class="fa-brands fa-instagram"></i></a></div></div><div class="form-card reveal"><span class="section-tag" style="margin-bottom:.7rem">Send a Message</span><h3>Reach our export desk.</h3><p>Ask about product availability, payment terms, shipping coordination, or custom supply programs.</p><form id="contactForm" novalidate><div class="form-grid"><div class="field"><label for="contactName">Name*</label><input id="contactName" name="name" type="text" required></div><div class="field"><label for="contactEmail">Email*</label><input id="contactEmail" name="email" type="email" required></div><div class="field-full"><label for="contactSubject">Subject*</label><input id="contactSubject" name="subject" type="text" required></div><div class="field-full"><label for="contactMessage">Message*</label><textarea id="contactMessage" name="message" required></textarea></div></div><div class="form-actions"><button class="btn btn-green" type="submit"><i class="fa-regular fa-paper-plane"></i>Send Message</button><span class="form-note">Messages are stored locally so nothing gets lost.</span></div></form></div></div></div></section>
+        <section class="cta-section"><div class="cta-shell reveal"><span class="section-tag" style="justify-content:center;color:rgba(232,213,163,.9)">Ready When You Are</span><h2>Ready to Export with <span class="gold-script">Confidence?</span></h2><p>Start a conversation about your target commodity, desired volume, and delivery route. We'll shape a premium export experience around your commercial goals.</p><a class="btn btn-gold" href="#quote">Get Started Today</a></div></section>
+    </main>
+    <section class="partner-section"><a class="partner-card reveal" href="https://nelviusgreytech.wixsite.com/nelviusgrey-tech" target="_blank" rel="noreferrer"><span class="partner-mark"><img src="NelviusGrey Tech Logo.png" alt="NelviusGrey Tech logo"></span><span class="partner-copy"><small>Technology Partner</small><strong>NelviusGrey Tech</strong><span>Creative technology partner behind the refined digital experience for Exports Royale.</span></span><span class="partner-link">Visit Partner <i class="fa-solid fa-arrow-up-right-from-square"></i></span></a></section>
+    <footer class="site-footer"><div class="footer-grid"><div class="footer-brand"><span class="brand-mark"><img src="lobo 1.png" alt="Exports Royale logo"></span><strong>Exports Royale</strong><p>Premium Nigerian cash crops for global buyers who value assurance, elegance, and dependable execution.</p><div class="social-row"><a class="social-link" href="#"><i class="fa-brands fa-facebook-f"></i></a><a class="social-link" href="#"><i class="fa-brands fa-x-twitter"></i></a><a class="social-link" href="#"><i class="fa-brands fa-linkedin-in"></i></a><a class="social-link" href="#"><i class="fa-brands fa-instagram"></i></a></div></div><div class="footer-col"><h4>Quick Links</h4><ul class="footer-links"><li><a href="#products">Products</a></li><li><a href="#process">Process</a></li><li><a href="#quote">Quote</a></li><li><a href="#contact">Contact</a></li></ul></div><div class="footer-col"><h4>Products</h4><ul class="footer-links"><li><a href="#products">Cashew</a></li><li><a href="#products">Cocoa</a></li><li><a href="#products">Sesame</a></li><li><a href="#products">Ginger</a></li></ul></div><div class="footer-col"><h4>Support</h4><ul class="footer-links"><li><a href="#contact">FAQ</a></li><li><a href="#process">Shipping</a></li><li><a href="#quote">Payment Terms</a></li><li><a href="#contact">Privacy</a></li></ul></div></div><div class="footer-bottom"><span>&copy; 2026 Exports Royale. All rights reserved.</span><a href="https://nelviusgreytech.wixsite.com/nelviusgrey-tech" target="_blank" rel="noreferrer">Designed by NelviusGrey Tech</a></div></footer>
+    <button class="cart-fab" id="cartFab" aria-label="Open cart"><i class="fa-solid fa-bag-shopping"></i><span class="cart-badge" id="cartCount">0</span></button>
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+    <aside class="cart-drawer" id="cartDrawer"><div class="drawer-head"><div><h3>Cart</h3><p style="color:var(--slate)">Anonymous browser cart saved locally.</p></div><button class="icon-btn" id="cartClose"><i class="fa-solid fa-xmark"></i></button></div><div class="cart-items" id="cartItems"></div><div class="drawer-foot"><div class="drawer-total"><strong>Total</strong><span id="cartTotal">$0</span></div><div class="drawer-actions"><button class="btn btn-gold" id="placeOrderBtn">Place Order</button><button class="btn btn-outline-dark" id="clearCartBtn">Clear Cart</button></div></div></aside>
+    <div class="overlay-backdrop" id="productOverlay"></div>
+    <div class="modal-shell" id="productModal"><div class="modal-card"><div class="modal-grid"><div class="modal-media"><img id="modalImage" src="" alt=""></div><div class="modal-copy"><div class="modal-copy-top"><div><div class="modal-category" id="modalCategory"></div><h3 id="modalTitle"></h3></div><button class="icon-btn" id="modalClose"><i class="fa-solid fa-xmark"></i></button></div><p id="modalDescription"></p><div class="modal-specs" id="modalSpecs"></div><div class="modal-price" id="modalPrice"></div><div class="modal-actions"><button class="btn btn-gold" id="modalAddToCart"><i class="fa-solid fa-bag-shopping"></i>Add to Cart</button><button class="btn btn-outline-dark" id="modalQuoteBtn"><i class="fa-regular fa-file-lines"></i>Request Quote</button></div></div></div></div></div>
+    <div class="toast-stack" id="toastStack"></div>
+    <script>
+        const STORAGE_KEYS={cart:"er_cart_v2",quotes:"er_quote_requests_v1",contacts:"er_contact_messages_v1"},fallbackImage="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900&q=80";
+        const products=[
+            {id:"cashew",name:"Cashew Nuts",category:"Nuts",priceLabel:"$5,800/MT",priceValue:5800,badge:"Premium",image:"https://passroninternational.com/wp-content/uploads/2026/01/05cbca7e-200c-4c93-95e0-cc0e409e24cf-768x579.jpg",description:"Bright, carefully sorted cashew kernels for premium buyers.",fullDescription:"Exports Royale supplies cashew nuts from Nigeria's top producing regions with emphasis on uniformity, low foreign matter, and careful bagging for export logistics.",specs:{Origin:"Kogi & Oyo",Grade:"WW240 / WW320",Moisture:"5% Max",Packaging:"Vacuum / Carton"}},
+            {id:"cocoa",name:"Cocoa Beans",category:"Beans",priceLabel:"$3,200/MT",priceValue:3200,badge:"Best Seller",image:"https://static.vecteezy.com/system/resources/thumbnails/026/781/373/small/coffee-beans-in-a-jute-sack-photo.jpg",description:"Export-grade cocoa beans with rich aroma and lot consistency.",fullDescription:"Selected from trusted producing clusters in Southwest and South-South Nigeria, then prepared for buyers who prioritize flavor integrity, clean presentation, and dependable shipment quality.",specs:{Origin:"Ondo & Cross River",Purity:"98%+",Moisture:"7.5% Max",Packaging:"Jute Bags"}},
+            {id:"sesame",name:"Sesame Seeds",category:"Seeds",priceLabel:"$1,450/MT",priceValue:1450,badge:"Popular",image:"https://thumbs.dreamstime.com/b/sesame-seeds-wooden-scoop-bag-closeup-sack-isolated-white-background-full-burlap-72553193.jpg",description:"Clean white sesame seeds for oil milling and food applications.",fullDescription:"Our sesame program focuses on bright color, high purity, careful cleaning, and export consistency for buyers who need reliable volume.",specs:{Origin:"Benue & Nasarawa",Purity:"99% Min",Oil:"50%+",Packaging:"50kg PP Bags"}},
+            {id:"ginger",name:"Ginger",category:"Spices",priceLabel:"$1,800/MT",priceValue:1800,badge:"Organic",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROt5dlNdgOkaV1gamPDO3yWiahiWTxuCPPLs5r7gw&s=0",description:"Aromatic Nigerian ginger prized for bold heat and clean slicing quality.",fullDescription:"We source and prepare ginger with attention to dryness, color, and cleanliness, helping buyers secure a spice line that performs across food, beverage, and wellness channels.",specs:{Origin:"Kaduna",Cut:"Split / Whole",Moisture:"12% Max",Packaging:"Jute / PP Bags"}},
+            {id:"garlic",name:"Garlic",category:"Spices",priceLabel:"$1,200/MT",priceValue:1200,badge:"",image:"https://www.shutterstock.com/image-photo/fresh-garlic-bulbs-peeled-cloves-260nw-2588430293.jpg",description:"Fresh, export-ready garlic with visual appeal and strong pungency.",fullDescription:"Our garlic is selected for appearance, aroma, and shipment readiness, making it ideal for distributors, processors, and importers seeking steady quality.",specs:{Origin:"Kano",Type:"Fresh Bulbs",Size:"Medium / Large",Packaging:"Mesh / Carton"}},
+            {id:"soya",name:"Soya Beans",category:"Legumes",priceLabel:"$650/MT",priceValue:650,badge:"",image:"https://c8.alamy.com/comp/2H0X98P/dried-soya-beans-in-bag-sack-isolated-on-white-background-save-clipping-path-2H0X98P.jpg",description:"Uniform Nigerian soya beans for feed, oil extraction, and food manufacturing.",fullDescription:"Exports Royale positions soya beans for industrial buyers focused on protein performance, clean lots, and cost-aware sourcing.",specs:{Origin:"Niger & Plateau",Protein:"35%+",Moisture:"12% Max",Packaging:"50kg Bags"}},
+            {id:"pigeon",name:"Pigeon Peas",category:"Legumes",priceLabel:"$950/MT",priceValue:950,badge:"",image:"https://5.imimg.com/data5/SELLER/Default/2024/6/429868533/IY/VF/FI/97517779/red-pigeon-peas.jpg",description:"Carefully cleaned pigeon peas with dependable export presentation.",fullDescription:"Our pigeon peas are sourced with attention to grain quality, color, and shipment consistency for customers who need dependable legume supply.",specs:{Origin:"Taraba & Kaduna",Purity:"98% Min",Moisture:"13% Max",Packaging:"50kg PP Bags"}},
+            {id:"hibiscus",name:"Hibiscus (Zobo)",category:"Herbs",priceLabel:"$2,200/MT",priceValue:2200,badge:"New",image:"https://www.shutterstock.com/image-photo/red-hibiscus-flower-bowl-dried-260nw-2635256371.jpg",description:"Deep-red hibiscus flower with vivid infusion color.",fullDescription:"Our hibiscus is selected for color, dryness, and purity so beverage brands and ingredient companies can buy with strong confidence in presentation and repeatability.",specs:{Origin:"Jigawa & Kano",Color:"Deep Ruby",Dryness:"Sun-Dried",Packaging:"Compressed Bales"}}
+        ];
+        const $=s=>document.querySelector(s),productGrid=$("#productGrid"),cartDrawer=$("#cartDrawer"),cartBackdrop=$("#cartBackdrop"),cartItems=$("#cartItems"),cartCount=$("#cartCount"),cartTotal=$("#cartTotal"),siteHeader=$("#siteHeader"),preloader=$("#preloader"),menuToggle=$("#menuToggle"),mobilePanel=$("#mobilePanel"),mobileBackdrop=$("#mobileBackdrop"),productModal=$("#productModal"),productOverlay=$("#productOverlay"),toastStack=$("#toastStack"),quoteForm=$("#quoteForm"),contactForm=$("#contactForm"),quoteProduct=$("#quoteProduct"),quoteQuantity=$("#quoteQuantity"),quoteDestination=$("#quoteDestination"),quoteRequirements=$("#quoteRequirements"),productMap=new Map(products.map(p=>[p.id,p]));
+        let cart=load(STORAGE_KEYS.cart,[]),activeProductId=null;
+        document.addEventListener("DOMContentLoaded",()=>{renderProducts();renderCart();updateHeader();setTimeout(()=>{preloader.classList.add("is-hidden");document.body.classList.remove("is-loading");observe();initCounters();syncLock();},1800);});
+        window.addEventListener("scroll",updateHeader,{passive:true});
+        document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(a){const t=$(a.getAttribute("href"));if(t){closeMobile();t.scrollIntoView({behavior:"smooth",block:"start"});}}});
+        productGrid.addEventListener("click",e=>{const b=e.target.closest("[data-action]"),c=e.target.closest(".product-card");if(!c)return;const id=c.dataset.productId;if(b){if(b.dataset.action==="quick-add")addToCart(id,1);return;}openModal(id);});
+        $("#cartFab").onclick=openCart;$("#cartClose").onclick=closeCart;cartBackdrop.onclick=closeCart;$("#clearCartBtn").onclick=clearCart;$("#placeOrderBtn").onclick=placeOrder;menuToggle.onclick=openMobile;$("#mobileClose").onclick=closeMobile;mobileBackdrop.onclick=closeMobile;productOverlay.onclick=closeModal;$("#modalClose").onclick=closeModal;$("#modalAddToCart").onclick=()=>activeProductId&&addToCart(activeProductId,1);$("#modalQuoteBtn").onclick=()=>{if(activeProductId){prefillQuote(productMap.get(activeProductId));closeModal();}};
+        document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeCart();closeMobile();closeModal();}});
+        cartItems.addEventListener("click",e=>{const b=e.target.closest("[data-cart-action]");if(!b)return;const id=b.dataset.productId,a=b.dataset.cartAction;if(a==="increase")chg(id,1);if(a==="decrease")chg(id,-1);if(a==="remove")remove(id);});
+        quoteForm.onsubmit=e=>{e.preventDefault();if(!quoteForm.reportValidity())return toast("error","Incomplete quote request","Please complete all required quote fields.");const f=new FormData(quoteForm),arr=load(STORAGE_KEYS.quotes,[]);arr.unshift({id:`ERQ-${Date.now().toString(36).toUpperCase()}`,createdAt:new Date().toISOString(),fullName:f.get("fullName"),email:f.get("email"),company:f.get("company"),phone:f.get("phone"),productInterest:f.get("productInterest"),quantity:Number(f.get("quantity")),destination:f.get("destination"),requirements:f.get("requirements")});localStorage.setItem(STORAGE_KEYS.quotes,JSON.stringify(arr));if(quoteForm.dataset.fromCart==="true"){cart=[];saveCart();renderCart();delete quoteForm.dataset.fromCart;}quoteForm.reset();toast("success","Quote request saved","Your request has been stored locally and is ready for follow-up.");};
+        contactForm.onsubmit=e=>{e.preventDefault();if(!contactForm.reportValidity())return toast("error","Incomplete message","Please fill in all required contact fields.");const f=new FormData(contactForm),arr=load(STORAGE_KEYS.contacts,[]);arr.unshift({id:`ERC-${Date.now().toString(36).toUpperCase()}`,createdAt:new Date().toISOString(),name:f.get("name"),email:f.get("email"),subject:f.get("subject"),message:f.get("message")});localStorage.setItem(STORAGE_KEYS.contacts,JSON.stringify(arr));contactForm.reset();toast("success","Message saved","Your note has been stored locally so nothing gets lost.");};
+        function renderProducts(){productGrid.innerHTML=products.map(p=>`<article class="product-card reveal" data-product-id="${p.id}"><div class="product-image-wrap">${p.badge?`<span class="product-badge badge-${slug(p.badge)}">${p.badge}</span>`:""}<img src="${p.image}" alt="${p.name}" loading="lazy"><div class="product-overlay"><button class="btn btn-gold" type="button" data-action="quick-add"><i class="fa-solid fa-plus"></i>Quick Add</button></div></div><div class="product-info"><div class="product-category">${p.category}</div><h3 class="product-name">${p.name}</h3><p class="product-description">${p.description}</p><div class="product-footer"><div class="product-price">${p.priceLabel}<div style="font-family:Inter,sans-serif;font-size:.76rem;color:var(--slate);letter-spacing:.12rem;text-transform:uppercase;margin-top:.28rem">Per metric ton</div></div><button class="product-plus" type="button" data-action="quick-add"><i class="fa-solid fa-plus"></i></button></div></div></article>`).join("");productGrid.querySelectorAll("img").forEach(i=>i.onerror=()=>i.src=fallbackImage);}
+        function openModal(id){const p=productMap.get(id);if(!p)return;activeProductId=id;$("#modalImage").src=p.image;$("#modalImage").alt=p.name;$("#modalImage").onerror=()=>$("#modalImage").src=fallbackImage;$("#modalCategory").textContent=p.category;$("#modalTitle").textContent=p.name;$("#modalDescription").textContent=p.fullDescription;$("#modalPrice").textContent=p.priceLabel;$("#modalSpecs").innerHTML=Object.entries(p.specs).map(([k,v])=>`<div class="modal-spec"><strong>${k}</strong><span>${v}</span></div>`).join("");productOverlay.classList.add("is-active");productModal.classList.add("is-open");syncLock();}
+        function closeModal(){productOverlay.classList.remove("is-active");productModal.classList.remove("is-open");activeProductId=null;syncLock();}
+        function openMobile(){mobilePanel.classList.add("is-open");mobileBackdrop.classList.add("is-active");syncLock();}
+        function closeMobile(){mobilePanel.classList.remove("is-open");mobileBackdrop.classList.remove("is-active");syncLock();}
+        function openCart(){cartDrawer.classList.add("is-open");cartBackdrop.classList.add("is-active");syncLock();}
+        function closeCart(){cartDrawer.classList.remove("is-open");cartBackdrop.classList.remove("is-active");syncLock();}
+        function syncLock(){document.body.classList.toggle("no-scroll",document.body.classList.contains("is-loading")||cartDrawer.classList.contains("is-open")||mobilePanel.classList.contains("is-open")||productModal.classList.contains("is-open"));}
+        function addToCart(id,q){const p=productMap.get(id),x=cart.find(i=>i.id===id);if(!p)return;if(x)x.quantity+=q;else cart.push({id:p.id,quantity:q,name:p.name,priceValue:p.priceValue,priceLabel:p.priceLabel,image:p.image});saveCart();renderCart();toast("success","Added to cart",`${p.name} has been added to your anonymous cart.`);}
+        function chg(id,d){const x=cart.find(i=>i.id===id);if(!x)return;x.quantity+=d;if(x.quantity<=0)cart=cart.filter(i=>i.id!==id);saveCart();renderCart();}
+        function remove(id){const p=productMap.get(id);cart=cart.filter(i=>i.id!==id);saveCart();renderCart();if(p)toast("success","Removed from cart",`${p.name} has been removed.`);}
+        function clearCart(){if(!cart.length)return toast("error","Cart is already empty","Add a product before clearing the cart.");cart=[];saveCart();renderCart();toast("success","Cart cleared","Your anonymous cart has been reset.");}
+        function renderCart(){const qty=cart.reduce((s,i)=>s+i.quantity,0),total=cart.reduce((s,i)=>s+i.quantity*i.priceValue,0);cartCount.textContent=qty;cartTotal.textContent=money(total);if(!cart.length){cartItems.innerHTML=`<div class="cart-empty"><div style="width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:rgba(201,169,98,.12);color:var(--royal-gold-dark);font-size:1.5rem;margin:0 auto 1rem"><i class="fa-solid fa-bag-shopping"></i></div><h4 style="font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--deep-green);margin-bottom:.5rem">Your cart is empty</h4><p>Add products anonymously and build your export request before sending a quote inquiry.</p></div>`;return;}cartItems.innerHTML=cart.map(i=>`<article class="cart-item"><img src="${i.image}" alt="${i.name}"><div class="cart-item-info"><strong>${i.name}</strong><div class="cart-item-meta">${i.priceLabel} · Qty in MT</div><div class="cart-item-row"><div class="qty-controls"><button type="button" data-cart-action="decrease" data-product-id="${i.id}"><i class="fa-solid fa-minus"></i></button><span>${i.quantity}</span><button type="button" data-cart-action="increase" data-product-id="${i.id}"><i class="fa-solid fa-plus"></i></button></div><button class="cart-remove" type="button" data-cart-action="remove" data-product-id="${i.id}"><i class="fa-solid fa-trash-can"></i></button></div></div></article>`).join("");cartItems.querySelectorAll("img").forEach(i=>i.onerror=()=>i.src=fallbackImage);}
+        function placeOrder(){if(!cart.length)return toast("error","Cart is empty","Add products before placing an order request.");const qty=cart.reduce((s,i)=>s+i.quantity,0),multi=cart.length>1,first=productMap.get(cart[0].id),summary=cart.map(i=>`${i.name}: ${i.quantity} MT at ${i.priceLabel}`).join("\n");quoteProduct.value=multi?"Mixed Products":first.name;quoteQuantity.value=qty;quoteRequirements.value=`Cart request summary:\n${summary}\n\nPlease advise on availability, lead time, payment terms, and shipment options.`;quoteForm.dataset.fromCart="true";closeCart();$("#quote").scrollIntoView({behavior:"smooth",block:"start"});quoteDestination.focus({preventScroll:true});toast("success","Quote form prepared","Your cart has been moved into the quote request form.");}
+        function prefillQuote(p){quoteProduct.value=p.name;quoteQuantity.value=1;quoteRequirements.value=`Please share export details, lead time, packaging, and payment options for ${p.name}.`;$("#quote").scrollIntoView({behavior:"smooth",block:"start"});quoteDestination.focus({preventScroll:true});toast("success","Quote form prepared",`${p.name} has been added to the quote request form.`);}
+        function observe(){const els=[...document.querySelectorAll(".reveal:not([data-reveal-ready])")];if(!els.length)return;const o=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("is-visible");o.unobserve(en.target);}}),{threshold:.18,rootMargin:"0px 0px -10% 0px"});els.forEach(el=>{const siblings=[...(el.parentElement?.children||[])],order=Math.max(0,siblings.indexOf(el));el.dataset.revealReady="true";el.style.setProperty("--reveal-delay",`${Math.min(order,4)*90}ms`);o.observe(el);});}
+        function initCounters(){const items=[...document.querySelectorAll("[data-counter]:not([data-count-ready])")];if(!items.length)return;const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const el=en.target,target=Number(el.dataset.counter||0),suffix=el.dataset.suffix||"",card=el.closest(".stat-item"),duration=2200,start=performance.now();card?.classList.add("is-counting");const tick=now=>{const progress=Math.min((now-start)/duration,1),eased=1-Math.pow(1-progress,4),value=Math.round(target*eased);el.textContent=`${value}${suffix}`;if(progress<1)requestAnimationFrame(tick);else{el.textContent=`${target}${suffix}`;card?.classList.remove("is-counting");card?.classList.add("is-counted");}};requestAnimationFrame(tick);io.unobserve(el);}),{threshold:.22,rootMargin:"0px 0px -8% 0px"});items.forEach(el=>{el.dataset.countReady="true";el.textContent=`0${el.dataset.suffix||""}`;io.observe(el);});}
+        function updateHeader(){siteHeader.classList.toggle("is-scrolled",window.scrollY>50);}
+        function load(k,f){try{const v=localStorage.getItem(k);return v?JSON.parse(v):f;}catch{return f;}}
+        function saveCart(){localStorage.setItem(STORAGE_KEYS.cart,JSON.stringify(cart));}
+        function money(v){return new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}).format(v);}
+        function slug(v){return v.toLowerCase().replace(/[^a-z0-9]+/g,"-");}
+        function toast(type,title,msg){const t=document.createElement("div");t.className=`toast ${type}`;t.innerHTML=`<div class="toast-icon"><i class="fa-solid ${type==="success"?"fa-circle-check":"fa-circle-exclamation"}"></i></div><div class="toast-copy"><strong>${title}</strong><p>${msg}</p></div><button class="icon-btn" style="width:32px;height:32px" type="button"><i class="fa-solid fa-xmark"></i></button>`;const close=()=>t.remove();t.querySelector("button").onclick=close;toastStack.appendChild(t);setTimeout(close,3000);}
+    </script>
+</body>
+</html>
+
